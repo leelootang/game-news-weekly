@@ -1,0 +1,36 @@
+# Article Index - release_calendar / 2026-12-02
+
+- Records: 28
+- By source: `ceshibiao_17173` 4, `gematsu_release_dates` 8, `haoyou_kuaibao_3839` 16
+- Raw JSONL: `articles.jsonl`
+
+| # | ID | Source | Published | Chars | Status | Title | URL |
+| ---: | --- | --- | --- | ---: | --- | --- | --- |
+| 1 | `CBMiiAFBVV95cUxQUFhRTEhST2RCNWZDb1AyRzFXSHl1NENxQzRENVJTTkZIVTlV_20261202_9155056960` | `gematsu_release_dates` | 2026-12-02T15:35:46 | 436 | ok | AKIBA LOST now available for Xbox Series, Xbox One | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFhRTEhST2RCNWZDb1AyRzFXSHl1NENxQzRENVJTTkZIVTlVTUtWeEVZTjd2SGJHNHIwX2hzU2hIcGc4Z1RBRlVpZ1FRc0dZUzhLMzFJM0JQUDdIMV9NZXVuN2phRGtRd0pjdEpjajNqb0x0UTVLZXpSYTBtTC1jZ05Qb1ZsUlBD?oc=5) |
+| 2 | `CBMinAFBVV95cUxNSzRvS0lSTXJOaXVXSWY4czhraXNMdFV2SWNLMXFsQkZZOVpq_20261202_ecf0d06007` | `gematsu_release_dates` | 2026-12-02T15:12:39 | 558 | ok | State of Decay 3 launches in Early Access for PC on March 2, 2027 | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSzRvS0lSTXJOaXVXSWY4czhraXNMdFV2SWNLMXFsQkZZOVpqdVU1ODZhMFp5TWduakk1elZqVXVEcE5aaXplbXNycDZrOXUzTTdRSGJZSzdabnZ4VUxFNVJaU2ZwU2J3Qy1lQWlabXdIb1FSMGthSDYtZmN3OVd5c0JkNk1hTU1YWVBlWS1hb09FVWdERWhhZ084NjE?oc=5) |
+| 3 | `CBMilwFBVV95cUxPY2dpeEJJMkNHMnZFUnl1UXBFaHBVQTFGdkNyMExnM2J1cmd6_20261202_6cd876ae8e` | `gematsu_release_dates` | 2026-12-02T13:15:37 | 500 | ok | Bullet hell platformer Dream of Limbo launches in March 2027 | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2dpeEJJMkNHMnZFUnl1UXBFaHBVQTFGdkNyMExnM2J1cmd6WmRfRnBRNlFHdlpwc01LN0d6Zm0yajRpRC03WlBmY1pKS2liWVRIS1BZLVpaeGJLUWNSakhSczR2QVFGMzVfSFBLQmV6N1Bob2VuNGZmWkUyTHY1enlBMHVUTVRubnF6Z2RjV0JYRGtja3NF?oc=5) |
+| 4 | `CBMivwFBVV95cUxOaHl6VHhtcS1fVXAza2pkVGVKRlFnelVqdC1mUTRPcS00eGJq_20261202_a743dea1ef` | `gematsu_release_dates` | 2026-12-02T11:05:21 | 668 | ok | Panzer Dragoon II Zwei: Remake launches January 21, 2027 for PS5, Xbox Series, Switch 2, and PC | [link](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHl6VHhtcS1fVXAza2pkVGVKRlFnelVqdC1mUTRPcS00eGJqV2pFWVZxSkRqbjJ2a3l1QUIyUkNNVmFjbU1OQVJMb01nQTN4WkVzNHB3emRPa0tpdDdPT3ZiNklMRHpCOE5qcFphMnNlR1pqUjQwV3czVWhRRGFJVUNwcktKbUhUWjhta0F5NVhRemVqYVUwUVhNYWROLVJZTXh3MjYzU0RSR19KVjNGUlpXaFp0WTgtSzhlOVZlNA?oc=5) |
+| 5 | `184431_20261202_c15a05a686` | `haoyou_kuaibao_3839` | 2026-12-02T11:00:00 | 227 | ok | 灵魂潮汐：蚀月 - 11:00 测试预下载,12月3日开测 | [link](https://www.3839.com/a/184431.htm) |
+| 6 | `CBMiiAFBVV95cUxPVkhvTUhlVUxXeFdXLVhpUXJnaTBjdWkwX3pidlB5NnNCOVZZ_20261202_89d4aa7890` | `gematsu_release_dates` | 2026-12-02T10:05:52 | 496 | ok | Console Archives Heavy Barrel launches December 3 | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkhvTUhlVUxXeFdXLVhpUXJnaTBjdWkwX3pidlB5NnNCOVZZOTJNYldfMXc0TmktSHdFdnNMdVlyWmh5OXJ5aDZLU3oxU3A5MGV5cS1OdkU0M1hXNWl1WGdCSmhURkZycXQ2RVQ1TXVOcnRJZEdFV2liMFg4TGFsUkJkMTlFbzlU?oc=5) |
+| 7 | `CBMieEFVX3lxTE1QRkdpejgtY0xDWi1COUJLT3hreHpDdWFVSi0ybG9xQkZ1TEhF_20261202_22b8fd7ed3` | `gematsu_release_dates` | 2026-12-02T10:00:37 | 458 | ok | Mirth Island launches January 28, 2027 | [link](https://news.google.com/rss/articles/CBMieEFVX3lxTE1QRkdpejgtY0xDWi1COUJLT3hreHpDdWFVSi0ybG9xQkZ1TEhFSjIxZkpmeGV2LVhQVUdScG40eHVuckhsZFlCazZCYmpCOTRCc1RLb0xDdlVYdERWZmwwbk5seHFTSE5ISldibld0b0s2RHZYT2dYVA?oc=5) |
+| 8 | `186284_20261202_28f9c3ddc7` | `haoyou_kuaibao_3839` | 2026-12-02T10:00:00 | 212 | ok | 神奇波比 - 10:00 删档测试 | [link](https://www.3839.com/a/186284.htm) |
+| 9 | `202826_20261202_60d4fe073a` | `haoyou_kuaibao_3839` | 2026-12-02T10:00:00 | 216 | ok | 星海归旅人 - 10:00 限量抢注测试 | [link](https://www.3839.com/a/202826.htm) |
+| 10 | `192017_20261202_46b5994f14` | `haoyou_kuaibao_3839` | 2026-12-02T10:00:00 | 212 | ok | 十万个冷笑话之异世界大冒险 - 10:00 删档测试 | [link](https://www.3839.com/a/192017.htm) |
+| 11 | `205208_20261202_eb97084940` | `haoyou_kuaibao_3839` | 2026-12-02T10:00:00 | 207 | ok | 剑气与魔法 - 10:00 正式上线 | [link](https://www.3839.com/a/205208.htm) |
+| 12 | `CBMifkFVX3lxTFBkUVFlV2JXN3luYWNTbUlaYW5Nd0xiMC1sZVBZYnhBWW9OXzRZ_20261202_23a22646b3` | `gematsu_release_dates` | 2026-12-02T08:15:23 | 404 | ok | My Hero Ultra Rumble Mobile now available | [link](https://news.google.com/rss/articles/CBMifkFVX3lxTFBkUVFlV2JXN3luYWNTbUlaYW5Nd0xiMC1sZVBZYnhBWW9OXzRZeVRwV2xjM2xVWUtXdy1QM19NYmJpSVZCMjhwVDdRN1M0QTdXNHE0MlFuTlFTMll4ZEFzdG4zQkZNUTRZX0x5cFFnOVZRbFl5dGliVmZvTThnUQ?oc=5) |
+| 13 | `CBMigwFBVV95cUxOaTZ5dHFIUVg5UXVLeHF1VUtqVFJwVFZoVVZ0OXhqYVVnVEtv_20261202_79bb687115` | `gematsu_release_dates` | 2026-12-02T08:05:52 | 482 | ok | Arcade Archives Tecmo Cup launches December 3 | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaTZ5dHFIUVg5UXVLeHF1VUtqVFJwVFZoVVZ0OXhqYVVnVEtvdHlVRW5kVTMydlMzVEN1Ql9yN0RSX2Y1c1pTREFONXYyOXNiZWtlMy0wOTA5WWpNMkJhMTVqM3RVT1NEU1dDbXhOVFZNa25LX3hwS1gtcEZRMmlHY3VhOA?oc=5) |
+| 14 | `182601_20261202_a7fcbbd300` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 195 | ok | 龙王大人 - 开放下载 | [link](https://www.3839.com/a/182601.htm) |
+| 15 | `76473_20261202_f92608fd79` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 216 | ok | 阴阳师(官服) - 网易狼人杀联动开启 | [link](https://www.3839.com/a/76473.htm) |
+| 16 | `143516_20261202_3daea67d06` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 228 | ok | 绝区零(官服)-3.4新版本 - 《崩坏：星穹铁道》联动开启 | [link](https://www.3839.com/a/143516.htm) |
+| 17 | `91634_20261202_7259f84ea9` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 230 | ok | 狼人杀-官方正版 测试服 - 《阴阳师》联动开启 | [link](https://www.3839.com/a/91634.htm) |
+| 18 | `203043_20261202_899d6252b2` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 230 | ok | 未眠野-万物交互开放世界 - 参与快爆独家调研赢后续测试资格 | [link](https://www.3839.com/a/203043.htm) |
+| 19 | `200660_20261202_389d373221` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 210 | ok | 明日特攻队2-丧尸末日 - 定档12月22日正式上线 | [link](https://www.3839.com/a/200660.htm) |
+| 20 | `90818_20261202_8b68ef24f0` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 214 | ok | 明日方舟 - 新干员【莫菲丝】登场 | [link](https://www.3839.com/a/90818.htm) |
+| 21 | `149245_20261202_3d5a370953` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 232 | ok | 异人之下-12月17日上线 - 官宣12月3日早10点开启预创角 | [link](https://www.3839.com/a/149245.htm) |
+| 22 | `165494_20261202_bc60dbea36` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 218 | ok | 卡厄思梦境 - 全新战员「达莉安」登场 | [link](https://www.3839.com/a/165494.htm) |
+| 23 | `206681_20261202_45696811b1` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 207 | ok | 你的唯一招式是拼搏 - 海外上线，具体几点待定 | [link](https://www.3839.com/a/206681.htm) |
+| 24 | `207194_20261202_7d477c87a2` | `haoyou_kuaibao_3839` | 2026-12-02T00:00:00 | 204 | ok | 三国：群英涌现 - 已上线试玩 | [link](https://www.3839.com/a/207194.htm) |
+| 25 | `1035854_PC_27700_1796140800` | `ceshibiao_17173` | 2026-12-02T00:00:00 | 263 | ok | 绝区零 - 新版本 | [link](https://newgame.17173.com/game-info-1035854.html) |
+| 26 | `1034238_PC_27699_1796140800` | `ceshibiao_17173` | 2026-12-02T00:00:00 | 264 | ok | 暗黑破坏神4 - 新版本 | [link](https://newgame.17173.com/game-info-1034238.html) |
+| 27 | `4077829_MOBILE_13624_1796140800` | `ceshibiao_17173` | 2026-12-02T00:00:00 | 217 | ok | 天堂：血统 - 内测 | [link](https://newgame.17173.com/game-info-4077829.html) |
+| 28 | `1019612_PC_27026_1796140800` | `ceshibiao_17173` | 2026-12-02T00:00:00 | 243 | ok | 任天堂明星大乱斗 特别版 - 新版本 | [link](https://newgame.17173.com/game-info-1019612.html) |
