@@ -1,0 +1,53 @@
+# Article Index - release_calendar / 2026-12-16
+
+- Records: 45
+- By source: `ceshibiao_17173` 6, `gematsu_release_dates` 11, `haoyou_kuaibao_3839` 28
+- Raw JSONL: `articles.jsonl`
+
+| # | ID | Source | Published | Chars | Status | Title | URL |
+| ---: | --- | --- | --- | ---: | --- | --- | --- |
+| 1 | `CBMigwFBVV95cUxPdXRzcnB2N2M5aDVxNWhwcTFTRWMxUUJUMjZUWWlNWmdZQzlj_20261216_bacf2d26f0` | `gematsu_release_dates` | 2026-12-16T22:11:50 | 490 | ok | Mega Man: Dual Override launches April 23, 2027 | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXRzcnB2N2M5aDVxNWhwcTFTRWMxUUJUMjZUWWlNWmdZQzljNmJiRm9CNkJ6OUUwWTJKZW9hR1l0NnotQWxUby1lWFJUSzZWQWFxbDMwZlF1WVE2eFRaeFhHQ3dCeUlDdm1waDdkVzlzUVdBYkhNV1drb0VjMzV2WDhnVQ?oc=5) |
+| 2 | `CBMic0FVX3lxTE13U192VUNCS1lRTDdpSFRoN3ZnYjAwZUhNNm1qWGEzTWpJTVZq_20261216_8edb43d857` | `gematsu_release_dates` | 2026-12-16T16:04:56 | 440 | ok | Squadron 42 launches June 30, 2027 | [link](https://news.google.com/rss/articles/CBMic0FVX3lxTE13U192VUNCS1lRTDdpSFRoN3ZnYjAwZUhNNm1qWGEzTWpJTVZqREkyME5QcFN1b0NCMGtEZ2QxY2N6d3E0ZXJhaFlQbDRrYjl2blB2Q0FyektMSTlUZkpxQVVSVC15MWtFeTdXUTdfQ01sMWM?oc=5) |
+| 3 | `CBMiigFBVV95cUxNTXJLUklHMDdERTNQM216VUw2NVV5c2pYWXllTjRKcExsbUpR_20261216_ca0ffab84a` | `gematsu_release_dates` | 2026-12-16T14:17:28 | 509 | ok | Curse of the Crimson Stag launches January 18, 2027 | [link](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXJLUklHMDdERTNQM216VUw2NVV5c2pYWXllTjRKcExsbUpRc3FJeXE0dXdDcjBPTU55bGRhX3pPMW1lc3hxcnkxREw2UmhYclIzTkJ0eFVRY0xndTMtNjd6ZFBBdkdQSThFZVNKTjhENEE2Wjd4SWJBQ3RMcU5mbFF6UEtmbllZelE?oc=5) |
+| 4 | `CBMinwFBVV95cUxNY1dnMHYwQTNUd1FfMFpxa3k2bXk0LUp2RFhHM25HTl9URUlP_20261216_448883e7ce` | `gematsu_release_dates` | 2026-12-16T14:00:42 | 529 | ok | DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1dnMHYwQTNUd1FfMFpxa3k2bXk0LUp2RFhHM25HTl9URUlPei1rZTNzM05hVHBnUC1YdGZkWHZxSzJfVlluTkR2VndjSkh5SlJiZUlwWHFScEpma3BfYjhzODBKUHFOZkJvejlpSmdPa2RtT1BOVmE2TDBhb3piWDN3cnU2VmE0OU1fVE9aQlFnd2FFOUwzQzZKYVZ5YVk?oc=5) |
+| 5 | `CBMigwFBVV95cUxQVUpIM0Y1NkV2d3c5dUdpc3ZvS2NweXg5N2xkU3BTOGZkblkz_20261216_7050e8fd5e` | `gematsu_release_dates` | 2026-12-16T13:21:34 | 494 | ok | Rideshare “Stimulator” launches February 9, 2027 | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxQVUpIM0Y1NkV2d3c5dUdpc3ZvS2NweXg5N2xkU3BTOGZkblkzWDB5V0NXRmg4aFoyVi1BYlNKc0kzMGlKeWd4d19wYmk4em5tMEtGZzlKVy00cHJGNThLdTBWcHZlY2cydWJiM19QVnllbFBVbkpGTVBpVWt5c0c4eWctYw?oc=5) |
+| 6 | `CBMifEFVX3lxTE16bFAyR3FZNWFBeDQ2TnN3SkJFdmxrUHJIa2YwNXNiT2FQNlU3_20261216_0805b226f1` | `gematsu_release_dates` | 2026-12-16T12:00:27 | 469 | ok | Bless You Again launches January 26, 2027 | [link](https://news.google.com/rss/articles/CBMifEFVX3lxTE16bFAyR3FZNWFBeDQ2TnN3SkJFdmxrUHJIa2YwNXNiT2FQNlU3WDNhbWEzTGRNUUFmakU4S193bHhUYl9lOVVTRWk1TVJYTUlkc1BlV2tINk10QVJPQkhfT1BGbmhWT3V3cm1DMXUyWHVkLVM4bnZEdlNmc1Y?oc=5) |
+| 7 | `205473_20261216_5b04addb5b` | `haoyou_kuaibao_3839` | 2026-12-16T12:00:00 | 216 | ok | 武道仙宗-预下载 - 12:00 预下载，12月19日上线 | [link](https://www.3839.com/a/205473.htm) |
+| 8 | `179028_20261216_86d9f87acc` | `haoyou_kuaibao_3839` | 2026-12-16T11:00:00 | 225 | ok | 追逐卡蕾多 - 11:00 测试预下载，12月17日开测 | [link](https://www.3839.com/a/179028.htm) |
+| 9 | `CBMiiAFBVV95cUxOSko2UlUtQzFEaHQwOEQycUh5Q3dMT25oRFlLaTZCdk5PSVg4_20261216_7e20ddb55d` | `gematsu_release_dates` | 2026-12-16T10:10:36 | 497 | ok | Console Archives Nekozamurai launches December 17 | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSko2UlUtQzFEaHQwOEQycUh5Q3dMT25oRFlLaTZCdk5PSVg4S2ZUaU5GQklHeGhtYk5DM05WN0xzeHRtbmZqS29hR2dSR3ZKWFBTQ1dadXB3RWNZeGFSOWZaM3FMQ0JqNEVITDdGWnBLT3g0S3JlSGozakpabzZ2OXR5dFJ0QzQx?oc=5) |
+| 10 | `204940_20261216_ab48e399ff` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 203 | ok | 魔法之巅 - 10:00 正式上线 | [link](https://www.3839.com/a/204940.htm) |
+| 11 | `206870_20261216_2174b18509` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 208 | ok | 蔚蓝禁区 - 10:00 正式上线 | [link](https://www.3839.com/a/206870.htm) |
+| 12 | `181020_20261216_e401eb3544` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 231 | ok | 芙娅之魂-预下载 - 10:00 预下载，12月17日上线 | [link](https://www.3839.com/a/181020.htm) |
+| 13 | `207425_20261216_b5834b120b` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 204 | ok | 神州风闻录 - 10:00 正式上线 | [link](https://www.3839.com/a/207425.htm) |
+| 14 | `208383_20261216_0306ca37d7` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 202 | ok | 疯狂兵工厂 - 10:00 正式上线 | [link](https://www.3839.com/a/208383.htm) |
+| 15 | `207049_20261216_02d53e9848` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 201 | ok | 浮岛防线 - 10:00 正式上线 | [link](https://www.3839.com/a/207049.htm) |
+| 16 | `205594_20261216_0d315eb7f3` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 202 | ok | 指尖守卫战 - 10:00 正式上线 | [link](https://www.3839.com/a/205594.htm) |
+| 17 | `207095_20261216_089b719c6c` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 201 | ok | 指尖奇兵 - 10:00 正式上线 | [link](https://www.3839.com/a/207095.htm) |
+| 18 | `207159_20261216_bb631431f3` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 209 | ok | 战斗不能停 - 10:00 正式上线 | [link](https://www.3839.com/a/207159.htm) |
+| 19 | `202503_20261216_25d1b020da` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 205 | ok | 开心丛林冒险 - 10:00 正式上线 | [link](https://www.3839.com/a/202503.htm) |
+| 20 | `193152_20261216_f42cd6ba77` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 226 | ok | 奥特曼英雄决战 - 10:00 预下载，12月17日开测 | [link](https://www.3839.com/a/193152.htm) |
+| 21 | `206321_20261216_f1be288fbd` | `haoyou_kuaibao_3839` | 2026-12-16T10:00:00 | 201 | ok | 基因失控 - 10:00 上线试玩 | [link](https://www.3839.com/a/206321.htm) |
+| 22 | `CBMiigFBVV95cUxQM0FPZ3I5THJJVWdwTmllaDFKNmM2WmUxWTY4djhZa2M0ZmtI_20261216_618bdefcc4` | `gematsu_release_dates` | 2026-12-16T08:05:37 | 502 | ok | Arcade Archives Ridge Racer 2 launches December 17 | [link](https://news.google.com/rss/articles/CBMiigFBVV95cUxQM0FPZ3I5THJJVWdwTmllaDFKNmM2WmUxWTY4djhZa2M0ZmtIdkYyc1lWTEgyMld1QS1Sd3RKNVNzY3Zhd0NzdlEyWDU4RlUtbzJReWhRa0lZa3h5ZGJsNHNBV0FwQnZfTzhmdXV1NWJVbTFsMzhaVm1sZGZUcDRra0ZuUjJwZDc4ZFE?oc=5) |
+| 23 | `CBMijgFBVV95cUxQT3RvanZNakNVcmJHMzRnV1ZvbmZuX3FibjJVcXpwdFZudGk5_20261216_f805328ab0` | `gematsu_release_dates` | 2026-12-16T08:00:18 | 520 | ok | Into the Dead: Our Darkest Days launches March 10, 2027 | [link](https://news.google.com/rss/articles/CBMijgFBVV95cUxQT3RvanZNakNVcmJHMzRnV1ZvbmZuX3FibjJVcXpwdFZudGk5cGJHQW1ZNW9KTUJsb192ME5ab21fVmVuSFgtd0laNnB2ZDdvSWRfNk1VS1VRaE55WlI2MjZPcjRXRm83Qk9HeUxWZExld3FSdnVBTGM1b3hVQmF2TURxeTFBemR4SWxCbC1B?oc=5) |
+| 24 | `CBMifkFVX3lxTE8wWnJqRkdWQW5OVmhTN0NKQmtLRnZtSk9ibkVVbWc5TkRSdlU1_20261216_40007c8fb2` | `gematsu_release_dates` | 2026-12-16T07:31:38 | 467 | ok | Iron Saga VS for PS5 launches December 18 | [link](https://news.google.com/rss/articles/CBMifkFVX3lxTE8wWnJqRkdWQW5OVmhTN0NKQmtLRnZtSk9ibkVVbWc5TkRSdlU1OHBDR1UtbUFqRGlubElyY3JJWERrM09PZE1zZXBBZ09pbEQzcExIZ01hQVE0cmhvYzdlTkI3STJ4T2FPdHJHLWVqTnlOZkl4MkJDbnZtSlJvdw?oc=5) |
+| 25 | `CBMickFVX3lxTE5ORm5MaXdGWEZYUnhiSGZvOUpsNmxHUjd1a0J4TFBvVFNKNlNM_20261216_d36989892d` | `gematsu_release_dates` | 2026-12-16T05:05:12 | 372 | ok | BOKURA for PS5, PS4 now available | [link](https://news.google.com/rss/articles/CBMickFVX3lxTE5ORm5MaXdGWEZYUnhiSGZvOUpsNmxHUjd1a0J4TFBvVFNKNlNMbExpUU12NF9BVGpxUDdQS2h2TW1MN0RILXZJbXpYRUF4Ri03ZS1mQ2JEeW1Dc0pPc1JaaFA4SFczOXlUSWktcmloQUNaZw?oc=5) |
+| 26 | `113740_20261216_2ec1a9c377` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 228 | ok | 逃脱者：困境突围-付费下载版 - 限时15元折扣 | [link](https://www.3839.com/a/113740.htm) |
+| 27 | `202482_20261216_00408dbbd3` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 200 | ok | 西游奇妙冒险 - 开启不删档测试 | [link](https://www.3839.com/a/202482.htm) |
+| 28 | `142317_20261216_cc1a1655a9` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 226 | ok | 现代战舰-国服(官服) - 全新赛季「辉光天际」开启 | [link](https://www.3839.com/a/142317.htm) |
+| 29 | `164078_20261216_ab35d90a21` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 217 | ok | 王国保卫战5 - 限时15元折扣 | [link](https://www.3839.com/a/164078.htm) |
+| 30 | `156896_20261216_96fdbf098c` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 242 | ok | 火影忍者手游体验服 招募中 - 参与第47期资格招募赢体验资格 | [link](https://www.3839.com/a/156896.htm) |
+| 31 | `114995_20261216_fb6d7e0cb7` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 220 | ok | 植物大战僵尸2-微恐版 - 免费送豌豆射手超装 | [link](https://www.3839.com/a/114995.htm) |
+| 32 | `209252_20261216_3b387c88f6` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 206 | ok | 最后一部电梯-玩家自制 - 上线试玩 | [link](https://www.3839.com/a/209252.htm) |
+| 33 | `142198_20261216_3e174cfd11` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 227 | ok | 明日方舟：终末地(官服) - 6星干员【洛茜】限时复刻 | [link](https://www.3839.com/a/142198.htm) |
+| 34 | `180917_20261216_03e6075867` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 218 | ok | 幻想少女公会 - 限时异界地图「闪耀舞台」开放 | [link](https://www.3839.com/a/180917.htm) |
+| 35 | `123534_20261216_31ded69827` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 214 | ok | 幻塔 - 五周年送自选限定赤核箱 | [link](https://www.3839.com/a/123534.htm) |
+| 36 | `149742_20261216_47ad3b05ee` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 204 | ok | 好游快爆年度游戏大赏 - 玩家提名开启！入围名单由你来定 | [link](https://www.3839.com/a/149742.htm) |
+| 37 | `106235_20261216_611f4f6450` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 226 | ok | 原神(官服)-7.3新版本 - 冰神·安娜丝塔夏登场 | [link](https://www.3839.com/a/106235.htm) |
+| 38 | `152021_20261216_055e8e9021` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 227 | ok | 决胜巅峰(官服) - S43赛季开启，新英雄「多莉」登场 | [link](https://www.3839.com/a/152021.htm) |
+| 39 | `207386_20261216_95b5b8f29b` | `haoyou_kuaibao_3839` | 2026-12-16T00:00:00 | 216 | ok | 冒险与召唤-预下载 - 00:00 预下载，12月17日上线 | [link](https://www.3839.com/a/207386.htm) |
+| 40 | `1042345_PC_28362_1797350400` | `ceshibiao_17173` | 2026-12-16T00:00:00 | 251 | ok | 黎明前20分钟 - 新版本 | [link](https://newgame.17173.com/game-info-1042345.html) |
+| 41 | `10389_PC_28355_1797350400` | `ceshibiao_17173` | 2026-12-16T00:00:00 | 234 | ok | 诛仙 - 新版本 | [link](https://newgame.17173.com/game-info-10389.html) |
+| 42 | `1037039_PC_28503_1797350400` | `ceshibiao_17173` | 2026-12-16T00:00:00 | 261 | ok | 现代战舰 - 新版本 | [link](https://newgame.17173.com/game-info-1037039.html) |
+| 43 | `4033630_MOBILE_13692_1797350400` | `ceshibiao_17173` | 2026-12-16T00:00:00 | 235 | ok | 植物大战僵尸2 - 新版本 | [link](https://newgame.17173.com/game-info-4033630.html) |
+| 44 | `1031565_PC_28356_1797350400` | `ceshibiao_17173` | 2026-12-16T00:00:00 | 265 | ok | 原神 - 新版本 | [link](https://newgame.17173.com/game-info-1031565.html) |
+| 45 | `4076530_MOBILE_13693_1797350400` | `ceshibiao_17173` | 2026-12-16T00:00:00 | 236 | ok | 交错战线 - 新版本 | [link](https://newgame.17173.com/game-info-4076530.html) |
