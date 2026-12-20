@@ -1,0 +1,15 @@
+# deep_analysis/matthewball failed at 2026-12-20T00:19:25.835640+00:00
+# command: C:\Users\Admin\AppData\Local\Programs\Python\Python314\python.exe C:\Users\Admin\Documents\AI游戏行业周月报\collectors\matthewball.py --out C:\Users\Admin\Documents\AI游戏行业周月报\news_data\deep_analysis\2026-12-19 --max-pages 1 --preset yesterday
+# returncode: 1
+
+[config] window: 2026-12-19 00:00:00 <= published < 2026-12-20 00:00:00
+[config] output: C:\Users\Admin\Documents\AI游戏行业周月报\news_data\deep_analysis\2026-12-19
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\matthewball.py", line 260, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\matthewball.py", line 215, in main
+    xml_text = http_get(FEED_URL)
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\matthewball.py", line 72, in http_get
+    raise RuntimeError(f"GET failed after {HTTP_RETRIES} tries: {url} ({last_exc!r})")
+RuntimeError: GET failed after 3 tries: https://www.matthewball.co/all?format=rss (URLError(TimeoutError('_ssl.c:1063: The handshake operation timed out')))

@@ -1,0 +1,15 @@
+# deep_analysis/necromanov failed at 2026-12-20T00:19:38.311872+00:00
+# command: C:\Users\Admin\AppData\Local\Programs\Python\Python314\python.exe C:\Users\Admin\Documents\AI游戏行业周月报\collectors\necromanov.py --out C:\Users\Admin\Documents\AI游戏行业周月报\news_data\deep_analysis\2026-12-19 --max-pages 1 --preset yesterday
+# returncode: 1
+
+[config] window: 2026-12-19 00:00:00 <= published < 2026-12-20 00:00:00
+[config] output: C:\Users\Admin\Documents\AI游戏行业周月报\news_data\deep_analysis\2026-12-19
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\necromanov.py", line 261, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\necromanov.py", line 216, in main
+    xml_text = http_get(FEED_URL)
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\necromanov.py", line 73, in http_get
+    raise RuntimeError(f"GET failed after {HTTP_RETRIES} tries: {url} ({last_exc!r})")
+RuntimeError: GET failed after 3 tries: https://necromanov.wordpress.com/feed/ (URLError(gaierror(11002, 'getaddrinfo failed')))
