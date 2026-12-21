@@ -1,0 +1,46 @@
+# industry_news/gamelook failed at 2026-12-21T00:00:54.615876+00:00
+# command: C:\Users\Admin\AppData\Local\Programs\Python\Python314\python.exe C:\Users\Admin\Documents\AI游戏行业周月报\collectors\gamelook.py --out C:\Users\Admin\Documents\AI游戏行业周月报\news_data\industry_news\2026-12-20 --max-pages 5 --preset yesterday
+# returncode: 1
+
+[config] window: 2026-12-20 00:00:00 <= published < 2026-12-21 00:00:00
+[config] output: C:\Users\Admin\Documents\AI游戏行业周月报\news_data\industry_news\2026-12-20
+[list] open http://www.gamelook.com.cn/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\gamelook.py", line 97, in fetch_json
+    return json.loads(response.read().decode("utf-8-sig"))
+                      ~~~~~~~~~~~~~^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 478, in read
+    return self._read_chunked(amt)
+           ~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 608, in _read_chunked
+    value.append(self._safe_read(chunk_left))
+                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 648, in _safe_read
+    data = self.fp.read(cursize)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\gamelook.py", line 383, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\gamelook.py", line 351, in main
+    items = collect_news_items(since, until, args.max_pages)
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\gamelook.py", line 144, in collect_news_items
+    posts = fetch_json(url)
+  File "C:\Users\Admin\Documents\AI游戏行业周月报\collectors\gamelook.py", line 99, in fetch_json
+    raise RuntimeError(f"failed to fetch GameLook API: {url}: {exc}") from exc
+RuntimeError: failed to fetch GameLook API: http://www.gamelook.com.cn/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc: timed out
