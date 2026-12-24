@@ -138,7 +138,7 @@ def run_cli_json(cli: Path, arguments: list[str]) -> Any:
         message = result.stderr.strip() or output or f"exit code {result.returncode}"
         raise RuntimeError(f"cubox-cli failed: {message}")
     try:
-        payload = json.loads(output or "null")
+        payload = json.loads(output)
     except json.JSONDecodeError as exc:
         raise RuntimeError("cubox-cli returned invalid JSON") from exc
     # The official CLI wraps successful JSON when an upgrade notice is

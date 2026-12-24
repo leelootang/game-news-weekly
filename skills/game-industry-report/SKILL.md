@@ -5,6 +5,8 @@ description: 从本工作区 news_data 的 JSONL、索引和采集审计记录�
 
 # Game Industry Report
 
+行业与深度复核必读 [业务价值与核心人物审计](references/business-review.md)。新稿先判断事件，现场个案不得当作业务结果。
+
 ## 必读路由
 
 先读本文件。再按任务读取一层 reference，不要跳过适用文件：

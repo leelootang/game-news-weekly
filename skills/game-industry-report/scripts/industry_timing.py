@@ -61,6 +61,82 @@ def build_time_check(source_ids: list[str], inputs: dict, start: str, end: str,
             "event_date": event_date, "event_date_is_gate": False, "basis": basis}
 
 
+
+# Business relevance is reviewed separately from subject influence and genre.
+BUSINESS_VERSION = "business_value_v1"
+BUSINESS_START = "2026-12-24"
+EVENT_LEVELS = {
+    0: {"ordinary_activity", "routine_publicity", "other_excluded"},
+    1: {"lifecycle", "strategic_statement", "labor"},
+    2: {"platform_policy", "market_data", "ranking_structure", "product_status", "closure"},
+    3: {"launch", "capital", "leadership", "strategic_action", "exceptional_finance"},
+}
+PERSON_SIGNAL = re.compile(
+    r"演讲|主题分享|圆桌|专访|对谈|访谈|复盘|开发者大会|游戏大会|制作人|工作室负责人|主策|主美|"
+    r"姚\s*[远遠]|keynote|postmortem|interview|\b(?:GDC|TGDC|CGDC)\b", re.I)
+
+
+def people_sources(inputs):
+    return sorted(sid for sid, rec in inputs.items() if isinstance(rec, dict)
+                  and PERSON_SIGNAL.search(f"{rec.get('title', '')} {rec.get('text', '')}"))
+
+
+def validate_business(document, inputs, end):
+    if not isinstance(document, dict):
+        return ["missing business review"] if end >= BUSINESS_START else []
+    if end < BUSINESS_START and "business_review_version" not in document:
+        return []
+    errors = []
+    if document.get("business_review_version") != BUSINESS_VERSION:
+        errors.append("require business_review_version=business_value_v1")
+    if document.get("industry_promotion_version") != "evidence_promotion_v1":
+        errors.append("business review requires evidence_promotion_v1")
+    reviews = document.get("people_review")
+    if not isinstance(reviews, dict):
+        errors.append("people_review must map source IDs to dual reviews")
+        reviews = {}
+    for sid in people_sources(inputs):
+        review = reviews.get(sid)
+        if not isinstance(review, dict) or any(
+                not isinstance(review.get(k), str) or not review[k].strip()
+                for k in ("industry", "deep")):
+            errors.append(f"missing industry and deep review for speaker/interview: {sid}")
+    rows = document.get("decisions")
+    for row in rows if isinstance(rows, list) else []:
+        if not isinstance(row, dict) or row.get("section") not in ("industry", "industry_news"):
+            continue
+        cid = row.get("candidate_id", "?")
+        score = row.get("scores") or {}
+        level = score.get("event") if isinstance(score, dict) else None
+        included = row.get("decision") == "include"
+        if not included and (level in (None, 0) or row.get("decision") == "merge"):
+            continue
+        event = row.get("event_assessment")
+        if (not isinstance(event, dict) or type(level) is not int
+                or event.get("kind") not in tuple(EVENT_LEVELS.get(level, ()))
+                or not isinstance(event.get("basis"), str) or not event["basis"].strip()):
+            errors.append(f"event_assessment inconsistent with E: {cid}")
+        if not included:
+            continue
+        if level == 0:
+            errors.append(f"ordinary activity/E0 cannot enter industry: {cid}")
+        for key in ("business_impact", "decision_relevance"):
+            if not isinstance(row.get(key), str) or not row[key].strip():
+                errors.append(f"missing {key}: {cid}")
+        scope, link = row.get("result_scope"), row.get("result_linkage")
+        if scope not in ("product", "company", "market", "team", "platform", "ecosystem"):
+            errors.append(f"individual or onsite observation cannot support industry inclusion: {cid}")
+        if link not in ("direct", "measured_relationship", "coexistence", "unknown", "not_applicable"):
+            errors.append(f"invalid result_linkage: {cid}")
+        review = row.get("promotion_assessment")
+        if isinstance(review, dict) and review.get("qualified") is True:
+            expected = ("measured_relationship" if review.get("kind") == "quantified_relationship"
+                        else "direct")
+            if link != expected:
+                errors.append(f"promotion lacks business result linkage ({expected}): {cid}")
+    return errors
+
+
 def validate_timing_document(document: object, inputs: dict, report_path: Path) -> list[str]:
     start, end = report_window(report_path)
     explicit = isinstance(document, dict) and "industry_timing_version" in document
@@ -69,6 +145,7 @@ def validate_timing_document(document: object, inputs: dict, report_path: Path) 
     if not isinstance(document, dict) or document.get("industry_timing_version") != TIMING_VERSION:
         return [f"new report requires industry_timing_version={TIMING_VERSION}"]
     errors = []
+    errors.extend(validate_business(document, inputs, end))
     rows = document.get("decisions", [])
     if not isinstance(rows, list):
         return ["timing decisions must be a list"]

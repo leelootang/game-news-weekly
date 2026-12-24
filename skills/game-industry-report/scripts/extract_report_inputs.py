@@ -1043,6 +1043,61 @@ def write_index(path: Path, records: list[dict[str, Any]]) -> None:
     index.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+
+def source_review(workspace, records, start, end):
+    """Keep empty, failed and unverified channels distinct for editorial review."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("review_timing", Path(__file__).with_name("industry_timing.py"))
+    timing = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(timing)
+    result = {"people_sources": timing.people_sources({r["source_id"]: r for r in records}),
+              "sources": [], "alerts": [], "channel_checks": {}}
+    for day in iter_dates(start, end):
+        key = day.isoformat()
+        path = workspace / "news_data" / "_collector_runs" / key / "run_summary.json"
+        try:
+            data = json.loads(path.read_text(encoding="utf-8-sig"))
+            rows = data.get("results", [])
+        except (OSError, ValueError, AttributeError):
+            rows = []
+        if not rows:
+            result["alerts"].append(f"{key} missing collection log")
+        channels = {"media": [], "conference": [], "official": []}
+        for row in rows:
+            name = row["collector"]
+            count = row.get("in_window_article_count")
+            log = row.get("stdout") or ""
+            if row.get("status") != "ok" or row.get("returncode") not in (0, None):
+                state = "failed"
+            elif row.get("health") == "degraded" or re.search(r"(?:fail(?:ures)?|missing_date|skipped_nodate)=[1-9]", log):
+                state = "degraded"
+            elif count:
+                state = "saved"
+            elif count == 0 and (
+                (name == "cubox" and "discovered=0" in log and "failures=0" in log)
+                or (row.get("section") == "deep_analysis" and
+                    re.search(r"older=[1-9]|parsed [1-9]|fetched [1-9]|[1-9]\d* post URL", log)
+                    and re.search(r"in-window=0|collected 0 post|0 article\(s\) in window", log))):
+                state = "window_zero"
+            else:
+                state = "unverified"
+            result["sources"].append(dict(date=key, source=name, state=state, count=count))
+            if state in ("failed", "degraded", "unverified") or (name == "cubox" and not count):
+                result["alerts"].append(f"{key} {name} {state}")
+            if state not in ("failed", "unverified"):
+                if name in ("gcores", "gamelook", "youxiputao_sohu", "cgames", "youxichaguan", "youxituoluo"):
+                    channels["media"].append(name)
+                if re.search(r"(?:^|_)(?:tgdc|cgdc|gdc|conference)(?:_|$)", name):
+                    channels["conference"].append(name)
+                if name.endswith(("_newsroom", "_official")) or name == "unrealengine":
+                    channels["official"].append(name)
+        for name, sources in channels.items():
+            if not sources:
+                result["alerts"].append(f"{key} no verified {name} channel")
+        result["channel_checks"][key] = channels
+    return result
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workspace", default=".", help="Workspace root containing news_data")
@@ -1088,6 +1143,11 @@ def main() -> int:
         output, records, start.isoformat(), end.isoformat(), release_lookahead_days
     )
     write_index(output, records)
+    review = source_review(workspace, records, start, end)
+    output.with_name("source_review.json").write_text(
+        json.dumps(review, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    for alert in review["alerts"]:
+        print(f"[source review] {alert}")
     write_audits(
         output, records, start.isoformat(), end.isoformat(), release_lookahead_days
     )

@@ -205,13 +205,10 @@ async def collect_news_items(page, since: datetime, until: datetime, max_pages: 
         url = LIST_URL if page_no == 1 else f"{LIST_URL}?page={page_no}"
         print(f"[list] open {url}")
         await page.goto(url, wait_until="domcontentloaded", timeout=PAGE_TIMEOUT)
-        await page.wait_for_load_state("networkidle", timeout=PAGE_TIMEOUT)
-
         try:
-            await page.wait_for_selector('a[href*="/articles/"]', timeout=15_000)
-        except PWTimeout:
-            print("[list] no news links found; site structure may have changed", file=sys.stderr)
-            break
+            await page.wait_for_selector('a[href*="/articles/"]', timeout=PAGE_TIMEOUT)
+        except PWTimeout as exc:
+            raise RuntimeError(f"no article links on {url}") from exc
 
         rows = await page.evaluate(
             """() => {
@@ -221,7 +218,8 @@ async def collect_news_items(page, since: datetime, until: datetime, max_pages: 
                     const text = (a.innerText || a.textContent || '').trim();
                     return {
                         href,
-                        text
+                        text,
+                        published: a.querySelector('[title^="20"]')?.title || ''
                     };
                 });
             }"""
@@ -237,13 +235,19 @@ async def collect_news_items(page, since: datetime, until: datetime, max_pages: 
             news_id = match.group(1)
             if news_id in seen:
                 continue
-            seen.add(news_id)
-
             title, published_local = parse_list_text(row.get("text") or "", now)
+            published_local = parse_article_datetime(row.get("published") or "") or published_local
             if not published_local:
                 continue
+            seen.add(news_id)
 
-            if published_local >= until:
+            # Relative labels round down elapsed time. Check boundary candidates
+            # against the absolute time in the article before writing anything.
+            label = row.get("text") or ""
+            slack = (timedelta(days=1) if "天前" in label else
+                     timedelta(hours=1) if "小时前" in label else
+                     timedelta(minutes=1) if "分钟前" in label else timedelta())
+            if published_local - slack >= until:
                 continue
             if published_local < since:
                 older_count += 1
@@ -260,6 +264,8 @@ async def collect_news_items(page, since: datetime, until: datetime, max_pages: 
             )
             page_new += 1
 
+        if not seen:
+            raise RuntimeError(f"no parseable article dates on {url}")
         print(f"[list] page {page_no}: +{page_new}, total {len(items)}")
         if older_count and page_new == 0:
             break
@@ -312,16 +318,11 @@ async def fetch_article_page_meta(page) -> dict[str, str]:
     return await page.evaluate(
         """() => {
             const h1 = document.querySelector('h1');
-            const time = document.querySelector('time');
-            const content = (
-                document.querySelector('article') ||
-                document.querySelector('main') ||
-                document.querySelector('[class*="original"]') ||
-                document.body
-            );
+            const time = document.querySelector('.originalPage_userInfo [title^="20"], time');
+            const content = document.querySelector('.newsPage_story .story, article .story, article');
             return {
                 title: h1 ? h1.innerText.trim() : '',
-                published: time ? (time.getAttribute('datetime') || time.textContent || '').trim() : '',
+                published: time ? (time.getAttribute('datetime') || time.title || time.textContent || '').trim() : '',
                 content_html: content ? content.innerHTML : '',
                 content_text: content ? content.innerText.trim() : ''
             };
@@ -329,7 +330,8 @@ async def fetch_article_page_meta(page) -> dict[str, str]:
     )
 
 
-async def save_article_pdf(context, item: NewsItem, out_dir: Path, manifest: dict) -> bool:
+async def save_article_pdf(context, item: NewsItem, out_dir: Path, manifest: dict,
+                           since: datetime, until: datetime) -> bool | None:
     recorded = manifest.setdefault("items", {}).get(item.news_id)
     if recorded and recorded.get("data_file"):
         print(f"[{item.news_id}] already saved, skip")
@@ -344,12 +346,16 @@ async def save_article_pdf(context, item: NewsItem, out_dir: Path, manifest: dic
     try:
         print(f"[{item.news_id}] open {item.url}")
         await page.goto(item.url, wait_until="domcontentloaded", timeout=PAGE_TIMEOUT)
-        await page.wait_for_load_state("networkidle", timeout=PAGE_TIMEOUT)
-        await page.wait_for_selector('h1, article, main, [class*="original"]', timeout=15_000)
+        await page.wait_for_function("""() => document.querySelector('h1')?.innerText.trim()
+            && document.querySelector('.newsPage_story .story, article .story, article')?.innerText.trim()""",
+            timeout=PAGE_TIMEOUT)
         page_meta = await fetch_article_page_meta(page)
         title = page_meta.get("title") or item.title
         page_published_at = parse_article_datetime(page_meta.get("published") or "")
         published_at = page_published_at or item.published_at
+        if not since <= published_at < until:
+            print(f"[{item.news_id}] outside window: {published_at}")
+            return None
         date_part = published_at.strftime("%Y-%m-%d")
         if not save_pdf_enabled():
             write_article_record(
@@ -460,7 +466,11 @@ async def main() -> None:
         ok = 0
         fail = 0
         for item in items:
-            if await save_article_pdf(context, item, args.out, manifest):
+            saved = await save_article_pdf(context, item, args.out, manifest, since, until)
+            if saved is None:
+                await asyncio.sleep(PER_ARTICLE_DELAY)
+                continue
+            if saved:
                 ok += 1
             else:
                 fail += 1
@@ -470,6 +480,8 @@ async def main() -> None:
         await browser.close()
 
     print(f"[done] ok={ok} fail={fail} output={args.out.resolve()}")
+    if fail:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

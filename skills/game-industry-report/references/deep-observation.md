@@ -1,5 +1,7 @@
 # 深度观察
 
+行业与深度复核必读 [业务价值与核心人物审计](business-review.md)。新稿先判断事件，现场个案不得当作业务结果。
+
 ## 正文
 
 日报和周末报默认选 1–2 条。周报只消费 `output/deep_observation_review/<周报start>_to_<周报end>_selection.md` 中用户明确选择的条目，无 selection 时允许省略。selection 文件名表示“交给哪一期周报消费”，不表示候选数据窗口。
